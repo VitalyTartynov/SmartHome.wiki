@@ -1,0 +1,1 @@
+![](http://arduino-project.net/wp-content/uploads/2016/03/NodeMcu-pinout-600x531.jpg)
